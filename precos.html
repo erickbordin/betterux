@@ -1,0 +1,110 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>betterux · Preços</title><meta name="theme-color" content="#f7f7f5"><script>
+(function(){
+  let theme='light'
+  try { theme=localStorage.getItem('betterux.theme')||theme } catch {}
+  if(location.protocol==='file:')theme=new URLSearchParams(location.search).get('tema')||theme
+  if(theme==='dark'){
+    document.documentElement.dataset.theme='dark'
+    document.querySelector('meta[name="theme-color"]').content='#141414'
+  }
+})()
+</script><style>*{box-sizing:border-box}
+:root{--a:#313131;--ink:#161616;--bg:#f7f7f5;--pad:5vw;--rule:1px solid #1616163d}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px Arial,sans-serif}
+a,button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:none;border:none;text-decoration:none;color:inherit;font:inherit;cursor:pointer;padding:0;transition:transform .23s}
+a:hover,button:hover{transform:translateY(-2px)}:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.row,nav,.links{display:flex;gap:2vw;align-items:center}.links{flex-wrap:wrap;margin-top:26px;gap:12px 24px}.row{justify-content:space-between}
+header{margin:0 var(--pad);min-height:96px;border-bottom:var(--rule);position:relative;z-index:3}
+.logo{font-size:clamp(32px,3.1vw,56px);font-weight:750;letter-spacing:-.085em}.logo b,i,nav a[aria-current],nav a:hover{color:var(--a)}
+nav{gap:2.6vw}#toggle{display:none}.btn{color:white;background:var(--a);padding:0 23px;min-height:50px;font-weight:600;border-radius:40px}.line{box-shadow:inset 0 -1px;overflow-wrap:anywhere}
+section,footer{padding:7vw var(--pad);border-bottom:var(--rule)}
+.grid,.cards{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:start}.grid>*{min-width:0}
+.hero{align-items:center;min-height:calc(94svh - 96px);gap:1vw;padding-block:5vw;grid-template-columns:1.06fr 1fr}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:500;letter-spacing:-.078em;line-height:.97;text-wrap:balance}
+h1{font-size:clamp(60px,9vw,180px);margin:25px 0 40px}h2{font-size:clamp(44px,5.6vw,125px)}
+h3{font-size:clamp(24px,2.2vw,50px);letter-spacing:-.055em;font-weight:500}
+i{font:italic 1.03em/.93 'Times New Roman',serif;letter-spacing:-.073em}
+p{font-size:clamp(17px,1.42vw,26px);letter-spacing:-.024em;line-height:1.48;max-width:42ch;margin:16px 0 24px;text-wrap:pretty}
+.tag,small{font:clamp(12px,.94vw,18px)/1.5 'Courier New',monospace;letter-spacing:.05em;text-transform:uppercase}
+.tag+h2{margin-top:24px}
+.gallery{position:relative;min-width:0}
+.slide{position:relative;display:block;background:#d5d5d2;aspect-ratio:1.12;overflow:hidden;border-radius:18px;animation:reveal .65s both}
+.slide:nth-child(2){background:#d5d5d2}
+img{display:block;width:100%}.slide img,.study img,.big img,.card img{box-shadow:0 18px 40px #10183a29}
+.slide .screen{position:absolute;width:86%;left:6%;top:16%;border-radius:9px;border:4px solid #15151b}
+.slide .phone{position:absolute;right:5%;width:24%;bottom:9%;border-radius:14%/7%;border:4px solid #15151b}
+.gallery .row{padding-top:12px}.switch{font-size:23px;width:44px;border:var(--rule);border-radius:50%;margin-left:6px}
+.trust{background:var(--a);color:white;align-items:center}.trust i{color:white}.trust h2{font-size:5vw}.trust p{margin-top:0}
+.cards{margin-top:45px;gap:2.5vw}.card{display:block}.card>div:first-child,.big{padding:10%;background:#d5d5d2;overflow:hidden;border-radius:12px}.card:nth-child(2)>div:first-child{background:#d5d5d2}.card img{transition:transform .6s;border-radius:6px}.card:hover img{transform:scale(1.06)}.card .row{margin-top:18px;flex-wrap:wrap}
+article{position:relative;padding-left:52px}article+article{border-top:var(--rule);padding-top:28px}article small{position:absolute;left:0;font-size:17px;color:var(--a)}.price{background:#e5e5e3;align-items:center}.price h2{color:var(--a)}
+details{border-top:var(--rule)}summary{cursor:pointer;font-size:clamp(18px,1.55vw,32px);letter-spacing:-.04em;padding:22px 0;list-style:none;display:flex;justify-content:space-between;gap:15px}summary::-webkit-details-marker{display:none}summary:after{content:'+'}details[open] summary:after{content:'−'}
+footer{background:#151515;color:white;padding-bottom:26px}footer i{color:#cececc}footer h2{font-size:8vw}.end{margin-top:7vw;padding-top:25px;border-top:1px solid #ffffff50}
+.big{margin:40px 0 7vw;padding:5%;background:#d5d5d2}.study{align-items:center;margin-bottom:4vw}.study img{border-radius:14%/7%;border:6px solid #141414;width:min(76%,350px);margin:auto}
+main{animation:reveal .65s both}main:focus{outline:0}@keyframes reveal{from{opacity:0;transform:translateY(14px)}}
+[hidden]{display:none!important}
+@media(max-width:950px){
+header{min-height:80px}nav{font-size:15px;gap:16px}.btn{font-size:15px;padding:0 15px}.hero{min-height:0;padding-block:9vw}.hero h1{font-size:9vw}.tag{letter-spacing:0}.card .row{gap:5px}.card .row span{font-size:14px}}
+@media(max-width:800px){
+header{gap:14px;min-height:72px}.logo{margin-right:auto}header .btn{font-size:14px;min-height:44px;padding:0 13px}#toggle{display:flex}nav{display:none;position:absolute;top:100%;background:var(--bg);padding:20px;left:0;right:0;box-shadow:0 18px 22px #0002;align-items:stretch;gap:6px;flex-direction:column;border-bottom:var(--rule)}nav.open{display:flex}
+.grid,.cards{grid-template-columns:100%;gap:35px}section,footer{padding-block:60px}.hero{padding-block:48px}.hero h1,h1{font-size:clamp(46px,15.6vw,98px);margin:20px 0 25px}
+.trust h2,footer h2,h2{font-size:clamp(41px,11vw,78px)}.gallery{width:100%;max-width:590px;margin:auto}.slide{aspect-ratio:1.21}.slide .screen{top:13%;border-width:3px}.slide .phone{border-width:3px;bottom:6%}.gallery .row{padding-top:7px}
+.links{gap:10px 18px;margin-top:16px}.end{margin-top:56px}.card .row{margin-top:14px}article{padding-left:38px}.tag{font-size:11px}
+.study img{max-width:270px}.big{margin-bottom:40px}.study{margin-bottom:40px}p{margin-bottom:18px}h1{overflow-wrap:anywhere}}
+@media(max-width:375px){header{gap:8px}header .btn{font-size:12px;padding:0 9px}.logo{font-size:26px}#current{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#intro{position:fixed;inset:0;z-index:9;background:#111;color:white;display:flex;align-items:center;justify-content:center;font-size:clamp(55px,9vw,150px);letter-spacing:-.07em;font-weight:bold;cursor:pointer;transition:transform .65s cubic-bezier(.76,0,.24,1),border-radius .65s}
+#intro small{position:absolute;bottom:6%;font-size:14px;letter-spacing:0;font-weight:400}#intro.exit{transform:translateY(-101%);border-radius:0 0 45% 45%}#intro[hidden]{display:none}
+
+header .btn{gap:0}#theme{border:var(--rule);width:44px;height:44px;flex:none;border-radius:50%}
+#theme:hover{background:var(--ink);color:var(--bg)}
+#theme:focus-visible,.btn:focus-visible{outline-color:var(--ink)}
+footer .btn:focus-visible{outline-color:white}
+#theme .sun,[data-theme=dark] #theme .moon{display:none}
+[data-theme=dark] #theme .sun{display:block}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141414;--ink:#f5f5f2;--a:#d6d6d2;--rule:1px solid #ffffff40}
+[data-theme=dark] .btn{background:#f5f5f2;color:#151515}
+[data-theme=dark] .trust{background:#303030}
+[data-theme=dark] .price{background:#232323}
+[data-theme=dark] .slide,[data-theme=dark] .card>div:first-child,[data-theme=dark] .big{background:#303030}
+[data-theme=dark] footer{background:#090909}
+[data-theme=dark] .slide img,[data-theme=dark] .study img,[data-theme=dark] .big img,[data-theme=dark] .card img{box-shadow:0 18px 40px #0006}
+@media(max-width:850px){header.row{gap:10px}header .btn{white-space:nowrap}}
+@media(max-width:500px){header .btn span{display:none}header.row{gap:6px}header .btn{padding:0 12px}header .logo{font-size:clamp(24px,7.3vw,32px)}}
+@media(max-width:360px){header.row{gap:4px}header .btn{padding:0 8px}#toggle{font-size:14px}}
+</style></head><body><header class="row"><a class="logo" href="index.html">betterux<b>.</b></a><button id="toggle" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="projetos.html">Projetos</a><a href="sobre.html">Quem faz</a><a aria-current="page" href="precos.html">Preços</a><a href="contato.html">Contato</a></nav><button type="button" id="theme" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M21 13A9.2 9.2 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button><a class="btn" href="https://wa.me/5551999902936" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><span>Falar no&nbsp;</span>WhatsApp ↗</a></header><main id="precos" tabindex="-1" data-title="Preços"><section><div class="tag">Investimento</div><h1>Quanto <i>custa?</i></h1><p>Ver a prévia é gratuito. Você só paga se decidir seguir com a finalização e a publicação do site.</p></section><section class="price grid"><div><div class="tag">Site institucional · Pagamento único</div><h2>R$ 899</h2><p>R$ 450 para começar e R$ 449 antes de publicar.</p></div><div><h3>Lançamento por R$ 599</h3><p>Condição para os três primeiros clientes, com autorização por escrito para exibir o projeto no portfólio. São R$ 300 no início e R$ 299 antes de publicar.</p></div></section><section class="grid"><h2>O que está<br><i>incluído.</i></h2><div><h3>Finalização e publicação</h3><p>Uso as fotos e os textos que você enviar e publico no seu endereço em até 5 dias úteis após receber tudo, incluindo os acessos.</p><h3>Ajustes e correções</h3><p>Uma rodada de até 10 mudanças pequenas em uma única lista, enviada em até 7 dias após receber a versão final. Inclui 30 dias de correção de erros.</p><h3>Manutenção opcional</h3><p>R$ 69 por mês ou R$ 49 na condição de lançamento. Inclui acompanhamento de disponibilidade e dois créditos mensais que não acumulam. Uma troca de foto ou texto usa um crédito. Cancele quando quiser.</p><h3>Orçamento à parte</h3><p>Loja, sistema de agendamento, textos longos, sessão de fotos e anúncios. Confirmo com você os custos de domínio e hospedagem antes de qualquer mudança.</p></div></section><section class="grid"><h2>Dúvidas<br><i>frequentes.</i></h2><div><details><summary>A prévia muda meu site atual?</summary><p>Não. A prévia fica separada. Seu site continua funcionando como está até você aprovar a publicação.</p></details><details><summary>E se eu não quiser seguir?</summary><p>É só me avisar. Apago a prévia e você não paga nada.</p></details><details><summary>Preciso pagar todo mês?</summary><p>A manutenção é opcional. Você pode continuar com a hospedagem atual se ela for compatível. Os custos do domínio e da hospedagem dependem dos seus fornecedores.</p></details><details><summary>Meu domínio continua no meu nome?</summary><p>Sim. Você mantém o domínio e o controle do endereço, mesmo se cancelar a manutenção.</p></details><details><summary>Minha empresa vai aparecer no portfólio?</summary><p>Só com sua autorização por escrito. Se preferir manter o projeto privado, o valor regular é R$ 899.</p></details></div></section></main><footer><div class="tag">Contato direto com Erick Bordin</div><h2>Vamos <i>conversar?</i></h2><div class="links"><a class="btn" href="https://wa.me/5551999902936" target="_blank" rel="noopener">Falar no WhatsApp ↗</a><a class="line" href="mailto:ericksouzabordin3@gmail.com">ericksouzabordin3@gmail.com</a></div><div class="row end"><a class="logo" href="index.html">betterux.</a><button id="replay">Rever abertura ↻</button></div></footer><div id="intro" hidden><span>Olá</span><small>Pular abertura ↗</small></div>
+<script>const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
+function menu(open){$('#nav').classList.toggle('open',open);$('#toggle').setAttribute('aria-expanded',open);$('#toggle').textContent=open?'Fechar':'Menu'}
+$('#toggle').onclick=()=>menu(!$('#nav').classList.contains('open'))
+document.addEventListener('click',e=>{if(!e.target.closest('#toggle'))menu(false)})
+let project=0
+all('.switch').forEach(b=>b.onclick=()=>{project=1-project;all('.slide').forEach((el,i)=>el.hidden=i!==project);$('#current').href=all('.slide')[project].href;$('#current').textContent=project?'02 / 02　 Hooty ↗':'01 / 02　 SeuCorre ↗'})
+const intro=$('#intro');let timers=[]
+function stop(){timers.forEach(clearTimeout);timers=[];intro.hidden=true;document.querySelectorAll('main,header,footer').forEach(el=>el.inert=false)}
+function play(){stop();intro.hidden=false;intro.className='';document.querySelectorAll('main,header,footer').forEach(el=>el.inert=true);['Hello','Bonjour','Ciao','Hola','Olá','betterux.'].forEach((w,i)=>timers.push(setTimeout(()=>$('#intro span').textContent=w,[0,350,600,810,1040,1450][i])));timers.push(setTimeout(()=>intro.className='exit',1920),setTimeout(stop,2600))}
+intro.onclick=stop;$('#replay').onclick=play
+
+document.onkeydown=e=>{if(!intro.hidden){stop();return}if(e.key==='Escape')menu(false)}
+if(!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&$('main').id==='index'){try{if(!sessionStorage.betterIntro){sessionStorage.betterIntro=1;play()}}catch{play()}}</script><script>
+(function(){
+ const root=document.documentElement, button=document.getElementById('theme')
+ function setTheme(dark){
+   const value=dark?'dark':'light'
+   root.dataset.theme=value
+   button.setAttribute('aria-pressed',String(dark))
+   button.title=dark?'Ativar modo claro':'Ativar modo escuro'
+   document.querySelector('meta[name="theme-color"]').content=dark?'#141414':'#f7f7f5'
+   if(location.protocol==='file:'){
+     for(const a of document.links){
+       if(a.protocol==='file:'&&!a.getAttribute('href').startsWith('#')&&a.pathname.endsWith('.html')) a.search='?tema='+value
+     }
+   }
+ }
+ setTheme(root.dataset.theme==='dark')
+ button.addEventListener('click',()=>{
+   setTheme(root.dataset.theme!=='dark')
+   try{localStorage.setItem('betterux.theme',root.dataset.theme)}catch{}
+ })
+ window.addEventListener('storage',event=>{if(event.key==='betterux.theme')setTheme(event.newValue==='dark')})
+ window.addEventListener('pageshow',event=>{if(event.persisted){try{const v=localStorage.getItem('betterux.theme');if(v)setTheme(v==='dark')}catch{}}})
+})()
+</script></body></html>
