@@ -28,8 +28,8 @@ p{font-size:clamp(17px,1.42vw,26px);letter-spacing:-.024em;line-height:1.48;max-
 .tag+h2{margin-top:24px}
 .projetos .intro{margin-top:24px;max-width:56ch}.projetos .grid{margin-top:4vw;gap:3vw}
 .mesa{position:relative;display:block;background:#d5d5d2;aspect-ratio:1.5;overflow:hidden;border-radius:18px}
-.mesa .screen{position:absolute;width:86%;left:6%;top:9%;border-radius:9px;border:4px solid #15151b}
-.mesa .phone{position:absolute;right:5%;width:22%;bottom:7%;border-radius:14%/7%;border:4px solid #15151b}
+.mesa .screen{aspect-ratio:auto 1.6;position:absolute;width:86%;left:6%;top:9%;border-radius:9px;border:4px solid #15151b}
+.mesa .phone{aspect-ratio:auto .462;position:absolute;right:5%;width:22%;bottom:7%;border-radius:14%/7%;border:4px solid #15151b}
 .projeto .tag{margin-top:24px}.projeto h3{font-size:clamp(30px,2.8vw,56px);margin-top:8px}.projeto p{margin:10px 0 14px}
 img{display:block;width:100%}.mesa img,.study img,.big img{box-shadow:0 18px 40px #10183a29}
 .trust{background:var(--a);color:white;align-items:center}.trust i{color:white}.trust h2{font-size:5vw}.trust p{margin-top:0}
@@ -72,15 +72,22 @@ footer .btn:focus-visible{outline-color:white}
 .abre{padding:0;border:0;margin-top:calc(var(--cab)*-1)}
 .topo{box-sizing:border-box;height:100svh;min-height:560px;padding:calc(var(--cab) + 5svh) var(--pad) 5svh;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}.topo a{pointer-events:auto}
 .abre h1{margin:0;font-size:min(18vw,(max(100svh,560px)*.9 - var(--cab) - 114px)/1.88);line-height:.94;letter-spacing:-.045em;white-space:nowrap}
-.abre h1 span span{display:inline}.abre h1>span{display:block}.abre h1>span+span{text-align:right}
+.abre h1>span{display:block}.abre h1>span+span{text-align:right}
 .convite{display:flex;justify-content:space-between;align-items:flex-end;gap:4vw}
 .convite p{margin:0;max-width:46ch}.convite .links{margin:0;flex:none}
+.abre #base{display:inline-block}
+.painel{background:#e5e5e3;padding:7vw var(--pad);display:flex;align-items:center;justify-content:center;text-align:center}
+[data-theme=dark] .painel{background:#303030}
+.painel h2{font-size:clamp(41px,8vw,150px)}.painel p{margin:28px auto 24px;max-width:50ch}
+.viva{height:280svh}.viva .cena{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden}
+.viva .topo{position:absolute;inset:0;height:auto;z-index:1}.viva .painel{position:absolute;inset:0;pointer-events:none}
+.viva.aberta .painel{pointer-events:auto}
 @media(max-width:950px){:root{--cab:81px}}
 @media(max-width:800px){:root{--cab:0px}.topo{height:auto;min-height:0;padding-block:48px 60px}.abre h1{font-size:min(18vw,110px);line-height:.97}.abre h1>span+span{text-align:left}
 .convite{flex-direction:column;align-items:flex-start;gap:20px;margin-top:28px}}
-</style><meta name="description" content="A betterux refaz sites de negócios de Porto Alegre e região. Conheça os projetos e veja uma prévia gratuita antes de contratar."><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:title" content="betterux · Início"><meta property="og:description" content="A betterux refaz sites de negócios de Porto Alegre e região. Conheça os projetos e veja uma prévia gratuita antes de contratar."><meta property="og:image" content="https://betterux.com.br/og.png"></head><body><header class="row"><a class="logo" aria-current="page" href="index.html">betterux<b>.</b></a><button id="toggle" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="projetos.html">Projetos</a><a href="sobre.html">Sobre</a><a href="precos.html">Preços</a><a href="contato.html">Contato</a></nav><button type="button" id="theme" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M21 13A9.2 9.2 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"></path><g class="sun"><circle cx="12" cy="12" r="4.3"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"></path></g></svg></button><a class="btn" href="https://wa.me/5551999902936?text=Ol%C3%A1!%20Conheci%20a%20betterux%20e%20gostaria%20de%20saber%20como%20funciona%20a%20pr%C3%A9via." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><span>Falar no&nbsp;</span>WhatsApp ↗</a></header><main id="index" tabindex="-1" data-title="Início"><section class="abre"><div class="topo"><h1><span>Seu site,</span> <span>de cara nova.</span></h1>
-<div class="convite"><p>Refazemos seu site para que seus clientes encontrem o que você oferece e saibam como falar com você. Veja uma prévia gratuita antes de decidir.</p><div class="links"><a class="btn" href="#projetos">Ver projetos ↓</a><a class="line" href="precos.html">Ver a oferta</a></div></div></div></section>
-<section class="trust grid"><h2>Recebeu uma<br><i>prévia?</i></h2><div><p>Preparamos por conta própria uma nova versão do seu site para você experimentar. Nada mudou no seu site atual. Se não quiser seguir, apagamos a prévia sem custo.</p><a class="line" href="sobre.html">Quem está por trás da betterux ↗</a></div></section>
+</style><meta name="description" content="A betterux refaz sites de negócios de Porto Alegre e região. Conheça os projetos e veja uma prévia gratuita antes de contratar."><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:title" content="betterux · Início"><meta property="og:description" content="A betterux refaz sites de negócios de Porto Alegre e região. Conheça os projetos e veja uma prévia gratuita antes de contratar."><meta property="og:image" content="https://betterux.com.br/og.png"></head><body><header class="row"><a class="logo" aria-current="page" href="index.html">betterux<b>.</b></a><button id="toggle" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="projetos.html">Projetos</a><a href="sobre.html">Sobre</a><a href="precos.html">Preços</a><a href="contato.html">Contato</a></nav><button type="button" id="theme" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M21 13A9.2 9.2 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"></path><g class="sun"><circle cx="12" cy="12" r="4.3"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"></path></g></svg></button><a class="btn" href="https://wa.me/5551999902936?text=Ol%C3%A1!%20Conheci%20a%20betterux%20e%20gostaria%20de%20saber%20como%20funciona%20a%20pr%C3%A9via." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><span>Falar no&nbsp;</span>WhatsApp ↗</a></header><main id="index" tabindex="-1" data-title="Início"><section class="abre"><div class="cena"><div class="topo"><h1><span>Seu site,</span> <span>de cara n<span id="o">o</span>va.<span id="base"></span></span></h1>
+<div class="convite"><p>Refazemos seu site para que seus clientes encontrem o que você oferece e saibam como falar com você. Veja uma prévia gratuita antes de decidir.</p><div class="links"><a class="btn" href="#projetos">Ver projetos ↓</a><a class="line" href="precos.html">Ver a oferta</a></div></div></div>
+<div class="painel"><div><h2>Recebeu uma<br><i>prévia?</i></h2><div class="resto"><p>Preparamos por conta própria uma nova versão do seu site para você experimentar. Nada mudou no seu site atual. Se não quiser seguir, apagamos a prévia sem custo.</p><a class="line" href="sobre.html">Quem está por trás da betterux ↗</a></div></div></div></div></section>
 <section class="grid"><h2>Como<br><i>funciona.</i></h2><div class="steps"><article><small>01</small><h3>Veja a prévia</h3><p>Abra o link no celular ou no computador. Experimente o que seus clientes fariam, como procurar um serviço ou encontrar seu WhatsApp.</p></article><article><small>02</small><h3>Combine os detalhes</h3><p>Se gostar da proposta, você aprova o orçamento e paga a entrada. Depois, envia as fotos, os textos e os acessos necessários.</p></article><article><small>03</small><h3>Aprove a publicação</h3><p>Você confere a versão final antes da troca. Com a sua aprovação e o pagamento do saldo, publicamos o site no endereço que você já usa.</p></article></div></section><section class="projetos" id="projetos"><div class="tag">Portfólio</div><h2>Sites feitos pela <i>betterux.</i></h2><p class="intro">Hooty e SeuCorre são projetos autorais da betterux. Abra cada site e veja como ele funciona no computador e no celular.</p><div class="grid"><div class="projeto"><a class="mesa" href="hooty.html" tabindex="-1" aria-hidden="true"><img loading="lazy" class="screen" src="hooty.webp" alt=""><img loading="lazy" class="phone" src="hooty-celular.webp" alt=""></a><div class="tag">Projeto autoral · Monitoramento de automações</div><h3>Hooty</h3><p>O site explica como a Hooty avisa pelo WhatsApp quando uma automação para de funcionar.</p><div class="links"><a class="line" href="hooty.html">Conhecer o projeto</a><a class="line" href="https://hooty.com.br/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Hooty em nova aba">hooty.com.br ↗</a></div></div>
 <div class="projeto"><a class="mesa" href="seucorre.html" tabindex="-1" aria-hidden="true"><img loading="lazy" class="screen" src="seucorre.webp" alt=""><img loading="lazy" class="phone" src="seucorre-celular.webp" alt=""></a><div class="tag">Projeto autoral · Aplicativo de corrida</div><h3>SeuCorre</h3><p>O site mostra como é um treino no aplicativo antes de a pessoa baixar.</p><div class="links"><a class="line" href="seucorre.html">Conhecer o projeto</a><a class="line" href="https://www.seucorre.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar SeuCorre em nova aba">seucorre.app ↗</a></div></div></div></section><section class="price grid"><div><div class="tag">Oferta de lançamento</div><h2>R$ 599</h2><p>Para os três primeiros clientes, com autorização por escrito para mostrar o site no portfólio da betterux.</p></div><div><h3>O que você recebe</h3><p>Refazemos o site com os textos e as fotos que você enviar. O valor inclui uma rodada de ajustes e a publicação no seu domínio. O prazo é de até 5 dias úteis após recebermos todo o material e os acessos.</p><a class="line" href="precos.html">Ver condições e pagamento ↗</a></div></section><section class="grid"><h2>Dúvidas<br><i>frequentes.</i></h2><div><details><summary>Ver a prévia me obriga a contratar?</summary><p>Não. A prévia é gratuita. Se preferir encerrar a conversa, é só avisar. Apagamos a prévia e você não paga nada.</p></details><details><summary>O que acontece com o site que já tenho?</summary><p>Ele continua no ar enquanto você avalia a proposta. Antes da troca, fazemos uma cópia do site atual. A nova versão só entra no ar com a sua aprovação.</p></details><details><summary>Posso manter meu endereço na internet?</summary><p>Sim. Seu domínio continua no seu nome. Se a hospedagem atual for compatível, podemos mantê-la. Explicamos qualquer mudança necessária antes de começar.</p></details><details><summary>Preciso pagar uma mensalidade?</summary><p>Não há mensalidade obrigatória da betterux. A manutenção é opcional. O domínio e a hospedagem podem ter custos próprios, cobrados pelos fornecedores.</p></details><details><summary>E se eu preferir não aparecer no portfólio?</summary><p>Podemos preparar um orçamento sem a condição de lançamento. Seu projeto só aparece no portfólio com sua autorização por escrito.</p></details></div></section></main><footer><div class="tag">betterux · Porto Alegre e região</div><h2>Vamos falar do <i>seu site?</i></h2><div class="links"><a class="btn" href="https://wa.me/5551999902936?text=Ol%C3%A1%2C%20betterux!%20Quero%20conversar%20sobre%20o%20meu%20site." target="_blank" rel="noopener">Falar no WhatsApp ↗</a><a class="line" href="mailto:ericksouzabordin3@gmail.com">ericksouzabordin3@gmail.com</a></div><div class="row end"><a class="logo" href="index.html">betterux.</a><button id="replay">Rever abertura ↻</button></div></footer><div id="intro" hidden=""><span>Olá</span><small>Pular abertura ↗</small></div>
 <script>const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
@@ -115,5 +122,47 @@ if(!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&$('m
  })
  window.addEventListener('storage',event=>{if(event.key==='betterux.theme')setTheme(event.newValue==='dark')})
  window.addEventListener('pageshow',event=>{if(event.persisted){try{const v=localStorage.getItem('betterux.theme');if(v)setTheme(v==='dark')}catch{}}})
+})()
+</script><script>
+(function(){
+ const computador=matchMedia('(min-width:801px) and (min-height:560px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)')
+ const abre=$('.abre'),cena=$('.cena'),titulo=$('.abre h1'),convite=$('.convite'),painel=$('.painel'),chamada=$('.painel h2'),resto=$('.painel .resto')
+ const mistura=(a,b,t)=>a+(b-a)*t,trava=t=>Math.max(0,Math.min(1,t))
+ let m,pedido=0
+ function mede(){
+   const pecas=[titulo,convite,painel,chamada,resto]
+   pecas.forEach(el=>el.removeAttribute('style'))
+   abre.classList.toggle('viva',computador.matches)
+   if(!computador.matches){m=null;return}
+   const c=cena.getBoundingClientRect(),letra=$('#o').getBoundingClientRect(),h=chamada.getBoundingClientRect(),em=parseFloat(getComputedStyle(titulo).fontSize)
+   const faixa=document.createRange();faixa.selectNodeContents(chamada)
+   const larguraTexto=faixa.getBoundingClientRect().width
+   m={cl:c.width,ca:c.height,x0:letra.left-c.left+letra.width/2+em*.0305,y0:$('#base').getBoundingClientRect().bottom-c.top-em*.226,l0:em*.35,a0:em*.465,xh:h.left-c.left+h.width/2,yh:h.top-c.top+h.height/2,s0:em*.268*.76/larguraTexto}
+   m.limite=Math.max(m.cl/m.l0,m.ca/m.a0)*2
+   titulo.style.transformOrigin=`${m.x0-titulo.offsetLeft}px ${m.y0-titulo.offsetTop}px`
+   desenha()
+ }
+ function desenha(){
+   pedido=0
+   if(!m)return
+   const t=trava(-abre.getBoundingClientRect().top/(abre.offsetHeight-m.ca)/.85)
+   const suave=v=>v/Math.cbrt(1+v*v*v)
+   const e=Math.pow(m.limite,t),u=(e-1)/(m.limite-1),texto=suave(m.s0*e)/suave(m.s0*m.limite)
+   const x=mistura(m.x0,m.cl/2,u),y=mistura(m.y0,m.ca/2,u)
+   painel.style.clipPath=t<1?`ellipse(${m.l0*e/2}px ${m.a0*e/2}px at ${x}px ${y}px)`:'none'
+   titulo.style.transform=`translate(${x-m.x0}px,${y-m.y0}px) scale(${e})`
+   titulo.style.visibility=t<1?'visible':'hidden'
+   chamada.style.transform=`translate(${x+(m.xh-m.cl/2)*u-m.xh}px,${y+(m.yh-m.ca/2)*u-m.yh}px) scale(${texto})`
+   resto.style.opacity=trava((t-.8)/.2)
+   resto.style.transform=chamada.style.transform.replace(/ scale.*/,'')
+   convite.style.opacity=1-trava(t/.18)
+   convite.style.visibility=t<.18?'visible':'hidden'
+   abre.classList.toggle('aberta',t>.96)
+ }
+ painel.addEventListener('focusin',()=>{if(m&&!abre.classList.contains('aberta'))scrollTo(0,abre.offsetTop+(abre.offsetHeight-m.ca)*.9)})
+ addEventListener('scroll',()=>{pedido=pedido||requestAnimationFrame(desenha)},{passive:true})
+ addEventListener('resize',mede)
+ mede()
+ document.fonts.ready.then(mede)
 })()
 </script></body></html>
